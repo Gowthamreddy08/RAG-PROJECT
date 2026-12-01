@@ -25,7 +25,8 @@ from groq import Groq
 
 load_dotenv()
 
-client = Groq(api_key=os.environ.get("GROQ_API_KEY"))
+client = Groq(api_key=os.environ.get("GROQ_API_KEY"),timeout=120.0,
+    max_retries=2)
 
 MODEL_NAME = "openai/gpt-oss-120b"
 
