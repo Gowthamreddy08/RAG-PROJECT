@@ -1,0 +1,19 @@
+Guideline: Evaluation of Joint Pain (adapted summary for educational/demo use)
+
+Joint pain should be characterized by number of joints involved, symmetry, presence of
+swelling or warmth, and duration, as these features help distinguish inflammatory from
+mechanical causes. Symmetric small-joint involvement with morning stiffness lasting more than
+30 minutes raises suspicion for an inflammatory or autoimmune process such as rheumatoid
+arthritis.
+
+A rheumatoid factor test, along with anti-CCP antibodies where available, should be obtained
+when rheumatoid arthritis is suspected, as these markers support the diagnosis and can guide
+early treatment, which improves long-term outcomes. ESR and CRP inflammatory markers are also
+useful, since elevated values support an active inflammatory process and can help track
+disease activity over time.
+
+Patients with joint pain should be advised to rest affected joints and avoid overexertion
+during acute flares, as continued mechanical stress can worsen inflammation and delay
+recovery. Applying ice to affected joints can help reduce acute inflammation and provide
+symptomatic relief. Persistent joint swelling, especially when accompanied by systemic
+symptoms such as fever or unexplained weight loss, warrants prompt rheumatologic evaluation.

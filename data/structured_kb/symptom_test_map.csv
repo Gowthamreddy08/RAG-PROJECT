@@ -1,0 +1,34 @@
+condition_or_symptom,recommended_test,precaution,rationale
+chest pain,ECG,Avoid exertion until cardiac cause is ruled out,Chest pain requires ruling out acute coronary syndrome via ECG and cardiac enzymes
+chest pain,Troponin blood test,Seek immediate care if pain radiates to arm or jaw,Elevated troponin indicates myocardial injury
+shortness of breath,Chest X-ray,Monitor oxygen saturation,Chest X-ray helps identify pulmonary causes such as pneumonia or effusion
+shortness of breath,Pulse oximetry,Seek care if SpO2 drops below 92%,Low oxygen saturation indicates respiratory compromise
+fever,Complete Blood Count (CBC),Stay hydrated and monitor temperature,CBC helps detect infection via elevated white blood cell count
+fever,Blood culture,Seek care if fever persists beyond 3 days,Blood culture identifies causative organism in suspected bacteremia
+persistent cough,Chest X-ray,Avoid smoking and irritants,Persistent cough over 2 weeks warrants imaging to rule out infection or malignancy
+persistent cough,Sputum culture,Isolate if tuberculosis is suspected,Sputum culture identifies bacterial or tuberculosis infection
+abdominal pain,Abdominal ultrasound,Avoid heavy meals until evaluated,"Ultrasound helps identify gallbladder, liver, or appendix abnormalities"
+abdominal pain,Liver function test,Avoid alcohol until results are reviewed,LFTs assess hepatic involvement in abdominal pain
+elevated blood glucose,HbA1c test,Monitor diet and reduce sugar intake,"HbA1c reflects average blood glucose over 3 months, confirming diabetes"
+elevated blood glucose,Fasting blood glucose,Recheck fasting levels if borderline,Fasting glucose confirms hyperglycemia diagnosis
+hypertension,Renal function test,Reduce salt intake and monitor BP daily,Kidney function affects and is affected by blood pressure regulation
+hypertension,Lipid profile,Adopt heart-healthy diet,Assesses cardiovascular risk associated with hypertension
+headache,CT scan of head,Seek immediate care if headache is sudden and severe,Rules out intracranial hemorrhage or mass lesion in red-flag headaches
+fatigue,Thyroid function test (TSH),Ensure adequate rest and sleep hygiene,Thyroid dysfunction is a common reversible cause of fatigue
+fatigue,CBC,Rule out anemia as a cause,Low hemoglobin can present as persistent fatigue
+joint pain,Rheumatoid factor test,Rest affected joints and avoid overexertion,Identifies autoimmune causes such as rheumatoid arthritis
+joint pain,ESR/CRP inflammatory markers,Apply ice to reduce inflammation,Elevated inflammatory markers support an inflammatory or autoimmune process
+low hemoglobin,Iron studies,Increase iron-rich foods in diet,Iron studies distinguish iron-deficiency anemia from other anemia types
+abnormal ECG,Echocardiogram,Avoid strenuous activity until cleared by cardiologist,Echocardiogram evaluates structural and functional heart abnormalities
+elevated blood pressure,Renal function test,Reduce salt intake and monitor BP daily,Kidney function affects and is affected by blood pressure regulation
+elevated blood pressure,Lipid profile,Adopt heart-healthy diet,Assesses cardiovascular risk associated with hypertension
+increased thirst,HbA1c test,Monitor diet and reduce sugar intake,HbA1c reflects average blood glucose over 3 months confirming diabetes
+frequent urination,Fasting blood glucose,Recheck fasting levels if borderline,Fasting glucose confirms hyperglycemia diagnosis
+stiffness,Rheumatoid factor test,Rest affected joints and avoid overexertion,Identifies autoimmune causes such as rheumatoid arthritis
+stiffness,ESR/CRP inflammatory markers,Apply ice to reduce inflammation,Elevated inflammatory markers support an inflammatory or autoimmune process
+leukocytosis,Blood culture,Seek care promptly given possible infection,Elevated white blood cell count suggests an active bacterial infection
+leukocytosis,CBC with differential,Monitor temperature and hydration,Differential count helps identify the type of infection or inflammation present
+elevated creatinine,Renal function test,Stay hydrated and avoid nephrotoxic medications,Elevated creatinine indicates reduced kidney filtration function
+elevated cholesterol,Lipid profile,Adopt a heart-healthy diet and increase physical activity,Elevated cholesterol is a modifiable cardiovascular risk factor
+thyroid dysfunction,Thyroid function test (TSH),Ensure adequate rest and monitor for weight or energy changes,Abnormal TSH indicates thyroid gland dysfunction requiring further evaluation
+low platelet count,CBC with differential,Avoid activities with high bleeding or injury risk,Low platelet count increases bleeding risk and requires further hematologic evaluation

@@ -1,0 +1,14 @@
+Guideline: Evaluation of Fever of Unclear Origin (adapted summary for educational/demo use)
+
+Fever is a common presenting symptom with a broad differential diagnosis. Initial workup should include
+a Complete Blood Count (CBC) with differential to assess for leukocytosis or leukopenia, which may
+indicate bacterial or viral infection respectively. Blood cultures should be obtained before initiating
+antibiotics if bacteremia or sepsis is suspected, particularly in patients with fever above 38.5C
+accompanied by chills, hypotension, or altered mental status.
+
+Patients should be advised to maintain hydration, monitor temperature regularly, and seek medical care
+if fever persists beyond three days, exceeds 39.5C, or is accompanied by neck stiffness, rash, difficulty
+breathing, or persistent vomiting.
+
+In patients with fever and localizing symptoms (e.g., dysuria, cough, abdominal pain), targeted testing
+such as urinalysis, chest X-ray, or abdominal imaging should be guided by the specific symptom complex.

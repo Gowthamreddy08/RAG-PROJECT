@@ -1,0 +1,19 @@
+Guideline: Evaluation of Acute Abdominal Pain (adapted summary for educational/demo use)
+
+Abdominal pain has a broad differential ranging from benign to surgical emergencies. Initial
+evaluation should assess pain location, onset, character, and associated symptoms such as
+nausea, vomiting, fever, or altered bowel habits. Right upper quadrant pain, especially after
+fatty meals, raises suspicion for biliary disease and warrants an abdominal ultrasound to
+assess the gallbladder and biliary tree.
+
+Liver function tests should be obtained when hepatic or biliary involvement is suspected, as
+elevated transaminases or bilirubin can help localize the underlying pathology. Patients with
+suspected gallbladder or hepatic involvement should be advised to avoid heavy or fatty meals
+until the underlying cause is evaluated, since fatty food intake can provoke biliary colic.
+
+Right lower quadrant pain with fever and rebound tenderness raises concern for appendicitis
+and typically requires urgent surgical evaluation and imaging. Patients should be advised to
+avoid alcohol consumption until liver function results are reviewed, as alcohol can worsen
+hepatic injury or confound the clinical picture. Persistent or worsening abdominal pain,
+especially with fever, guarding, or inability to tolerate oral intake, warrants urgent
+in-person evaluation.

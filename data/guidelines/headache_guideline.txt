@@ -1,0 +1,19 @@
+Guideline: Evaluation of Headache (adapted summary for educational/demo use)
+
+The vast majority of headaches are primary (tension-type, migraine) and do not require
+neuroimaging. However, certain "red flag" features should prompt urgent evaluation, including
+a CT scan of the head: sudden-onset severe headache ("thunderclap" headache), headache with
+fever and neck stiffness, headache following head trauma, new headache in a patient over 50,
+progressively worsening headache, or headache accompanied by neurological deficits, confusion,
+or seizure.
+
+A sudden and severe headache, often described as "the worst headache of my life," raises
+concern for subarachnoid hemorrhage and warrants immediate care and urgent CT imaging.
+Patients presenting with such red-flag features should be advised to seek immediate care
+rather than await routine evaluation, given the risk of a serious underlying intracranial
+process.
+
+For patients without red-flag features, a thorough history focusing on headache pattern,
+triggers, and associated symptoms is generally sufficient, and neuroimaging is not routinely
+indicated. Migraine and tension-type headache can typically be managed conservatively with
+attention to triggers, hydration, and standard analgesia.

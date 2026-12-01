@@ -1,0 +1,16 @@
+Guideline: Evaluation of Persistent Cough and Shortness of Breath (adapted summary for educational/demo use)
+
+Cough persisting beyond two weeks is considered subacute to chronic and warrants further investigation.
+A chest X-ray is recommended as the first-line imaging study to identify infectious, inflammatory, or
+malignant causes. If tuberculosis is suspected based on risk factors (travel history, exposure, night
+sweats, weight loss), sputum culture and acid-fast bacilli smear should be obtained, and the patient
+should be isolated pending results.
+
+Shortness of breath should be assessed with pulse oximetry at initial presentation. Oxygen saturation
+below 92% on room air indicates significant respiratory compromise and warrants urgent evaluation,
+including chest X-ray and arterial blood gas analysis where available. Patients should be advised to
+seek immediate care if breathlessness worsens at rest or is accompanied by chest pain, bluish
+discoloration of lips, or confusion.
+
+Common causes of chronic cough include post-nasal drip, gastroesophageal reflux disease, asthma, and
+ACE-inhibitor use, and these should be considered when initial imaging is unremarkable.

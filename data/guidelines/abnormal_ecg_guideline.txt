@@ -1,0 +1,18 @@
+Guideline: Follow-Up of Abnormal ECG Findings (adapted summary for educational/demo use)
+
+An abnormal ECG finding, whether identified incidentally or during workup of symptoms such as
+chest pain or palpitations, generally warrants further structural and functional cardiac
+evaluation. An echocardiogram is recommended to assess cardiac chamber size, wall motion,
+valve function, and ejection fraction, since ECG abnormalities alone cannot fully characterize
+underlying structural heart disease.
+
+Patients with a newly identified abnormal ECG should be advised to avoid strenuous physical
+activity until they have been cleared by a cardiologist, as unrecognized structural heart
+disease or arrhythmia can pose a risk during exertion. This precaution applies particularly to
+findings suggestive of ischemia, significant arrhythmia, or conduction abnormalities.
+
+The urgency of follow-up depends on the specific ECG finding: ST-segment changes or evidence
+of acute ischemia require immediate evaluation, while nonspecific or chronic-appearing changes
+may be followed up on a more routine basis in consultation with a cardiologist. Correlation
+with the patient's symptoms and clinical context is essential in determining the appropriate
+next steps.

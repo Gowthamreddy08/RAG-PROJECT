@@ -1,0 +1,17 @@
+Guideline: Evaluation of Acute Chest Pain (adapted summary for educational/demo use)
+
+Patients presenting with chest pain should undergo prompt evaluation to rule out life-threatening causes,
+particularly acute coronary syndrome (ACS), pulmonary embolism, and aortic dissection.
+
+Initial assessment includes a 12-lead ECG within 10 minutes of presentation. Serial troponin measurements
+(at presentation and 2-3 hours later) are recommended to detect myocardial injury. Chest pain that is
+exertional, radiates to the arm or jaw, or is associated with diaphoresis raises suspicion for ACS and
+warrants urgent cardiology evaluation.
+
+Patients should be advised to avoid physical exertion until cardiac causes have been excluded. If pain
+recurs at rest, worsens rapidly, or is accompanied by shortness of breath, syncope, or radiating pain,
+immediate emergency care should be sought.
+
+Risk stratification tools (e.g., HEART score) can help determine the need for further testing such as
+stress testing or coronary CT angiography in low-to-intermediate risk patients with a non-diagnostic
+initial workup.

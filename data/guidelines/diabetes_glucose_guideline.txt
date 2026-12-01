@@ -1,0 +1,18 @@
+Guideline: Evaluation of Elevated Blood Glucose and Suspected Diabetes (adapted summary for educational/demo use)
+
+Patients with symptoms suggestive of hyperglycemia (polyuria, polydipsia, unexplained weight
+loss, fatigue) or with incidentally discovered elevated glucose readings should undergo
+confirmatory testing. A fasting blood glucose test is recommended as an initial step; a
+fasting value of 126 mg/dL or higher on two separate occasions is consistent with diabetes.
+
+HbA1c testing is recommended to assess average blood glucose control over the preceding
+three months and is useful both for diagnosis and ongoing monitoring, since a single glucose
+reading can be affected by recent food intake or acute illness. An HbA1c of 6.5% or higher is
+consistent with diabetes.
+
+Patients with elevated blood glucose should be advised to monitor their diet and reduce sugar
+and refined carbohydrate intake while confirmatory testing is completed, as dietary
+modification can meaningfully affect glucose readings even before a formal diagnosis is made.
+Borderline fasting glucose results should be rechecked, since a single elevated reading is not
+sufficient for diagnosis. Patients with confirmed diabetes should also be evaluated for
+cardiovascular risk factors, as diabetes significantly increases cardiovascular disease risk.

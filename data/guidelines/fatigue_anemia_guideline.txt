@@ -1,0 +1,17 @@
+Guideline: Evaluation of Fatigue and Suspected Anemia (adapted summary for educational/demo use)
+
+Fatigue is a common, nonspecific presenting complaint with a wide differential including
+thyroid dysfunction, anemia, depression, sleep disorders, and chronic disease. Initial workup
+should include a thyroid function test (TSH), since both hypothyroidism and hyperthyroidism
+commonly present with fatigue and are readily treatable once identified.
+
+A Complete Blood Count (CBC) should also be obtained to evaluate for anemia, which frequently
+presents with fatigue, pallor, and reduced exercise tolerance. Patients being evaluated for
+fatigue should be advised to ensure adequate rest and sleep hygiene, as poor sleep is among
+the most common contributors to fatigue and is frequently under-addressed.
+
+When anemia is identified on CBC, iron studies (serum iron, ferritin, total iron-binding
+capacity) should be obtained to distinguish iron-deficiency anemia from other causes such as
+anemia of chronic disease or vitamin B12 deficiency, since management differs substantially
+between these categories. Patients with confirmed iron-deficiency anemia should be advised to
+increase iron-rich foods in their diet in addition to any prescribed supplementation.
